@@ -1,4 +1,24 @@
-# Dragon Robotics - Team #5002
+# Dragon Robotics - Team #5002 and Team #12388
+
+## About us
+
+An FRC team centered out of Memphis, Tennessee at Collierville High School. We use Java as our main programming language.
+
+## Current Season - REBUILT 2026
+
+REBUILT is the 2026 season of FRC's competitions. The game consists of acquiring fuel, yellow balls about 6-inches in diameter and 0.5lbs, and scoring them by shooting them into the hub, a 6-ft tall hoop that is only activated for about half the game.
+
+## About the Robot
+
+***PUT INFO HERE ABOUT OUR BOT***
+
+- **[Robot Repo](https://github.com/dragonrobotics/FRC-5002-REBUILT)** — Main robot code for the season
+
+
+## More info
+
+- **Website:** [Dragon Robotics](https://www.dragonrobotics.org/)
+- **Blue Alliance:** [Blue Alliance](https://beta.thebluealliance.com/team/5002/history)
 
 <!--
 
