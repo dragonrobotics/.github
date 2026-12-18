@@ -3,13 +3,7 @@
 ## About us
 An FRC team centered out of Collierville, Tennessee at Collierville High School. We use Java as our main programming language.
 
-## Current Season - REBUILT 2026
-REBUILT is the 2026 season of FRC's competitions. The game consists of acquiring fuel, yellow balls about 6-inches in diameter and 0.5lbs, and scoring them by shooting them into the hub, a 6-ft tall hoop that activates in rotating sessions throughout the match.
-
-### Our REBUILT Code Projects
-- **[5002 Robot Repo](https://github.com/dragonrobotics/FRC-5002-REBUILT)** — FRC Team 5002's robot code for the season
-
-## Future Season - BIOCORE 2027
+## Current Season - BIOCORE 2027
 BIOCORE is the 2027 season of FRC's competition. Not many details of the game are known right now, but a single game piece (of a shared size/color) is confirmed. There is large speculation that BIOCORE will be a "pick-and-place" game, unlike the shooter game that last year's REBUILT season was.
 
 ### Our BIOCORE Code Projects
