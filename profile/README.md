@@ -9,6 +9,7 @@ BIOCORE is the 2027 season of FRC's competition. Not many details of the game ar
 ### Our BIOCORE Code Projects
 - **[5002 Robot Repo](https://github.com/dragonrobotics/FRC-5002-BIOCORE)** — FRC Team 5002's robot code for the season
 - **[12388 Robot Repo](https://github.com/dragonrobotics/FRC-12388-BIOCORE)** — FRC Team 12388's robot code for the season
+- **[Systemcore Testing Platform](https://github.com/dragonrobotics/SystemCore-Testing-Platform)** — Our new testing rig to test code on.
 - **[Shared Robot Code](https://github.com/dragonrobotics/Dragon-Robotics-Shared-Code)** — A shared set of libraries and utility functions that both FRC 5002's code and 12388's code include as a GitHub submodule.
 
 ## More info
